@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\RouteTasks\\API\\Session01\\E-CommerceSess01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33659D60-2242-4664-95C4-E05F41F0B68B}|E-CommerceSess01\\E-CommerceSess01.csproj|d:\\routetasks\\api\\session01\\e-commercesess01\\e-commercesess01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33659D60-2242-4664-95C4-E05F41F0B68B}|E-CommerceSess01\\E-CommerceSess01.csproj|solutionrelative:e-commercesess01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33659D60-2242-4664-95C4-E05F41F0B68B}|E-CommerceSess01\\E-CommerceSess01.csproj|d:\\routetasks\\api\\session01\\e-commercesess01\\e-commercesess01\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33659D60-2242-4664-95C4-E05F41F0B68B}|E-CommerceSess01\\E-CommerceSess01.csproj|solutionrelative:e-commercesess01\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33659D60-2242-4664-95C4-E05F41F0B68B}|E-CommerceSess01\\E-CommerceSess01.csproj|d:\\routetasks\\api\\session01\\e-commercesess01\\e-commercesess01\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33659D60-2242-4664-95C4-E05F41F0B68B}|E-CommerceSess01\\E-CommerceSess01.csproj|solutionrelative:e-commercesess01\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\RouteTasks\\API\\Session01\\E-CommerceSess01\\E-CommerceSess01\\appsettings.json",
+              "RelativeDocumentMoniker": "E-CommerceSess01\\appsettings.json",
+              "ToolTip": "D:\\RouteTasks\\API\\Session01\\E-CommerceSess01\\E-CommerceSess01\\appsettings.json",
+              "RelativeToolTip": "E-CommerceSess01\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-05T03:08:40.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BasketController.cs",
+              "DocumentMoniker": "D:\\RouteTasks\\API\\Session01\\E-CommerceSess01\\E-CommerceSess01\\Controllers\\BasketController.cs",
+              "RelativeDocumentMoniker": "E-CommerceSess01\\Controllers\\BasketController.cs",
+              "ToolTip": "D:\\RouteTasks\\API\\Session01\\E-CommerceSess01\\E-CommerceSess01\\Controllers\\BasketController.cs",
+              "RelativeToolTip": "E-CommerceSess01\\Controllers\\BasketController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA6wCYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T02:48:10.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\RouteTasks\\API\\Session01\\E-CommerceSess01\\E-CommerceSess01\\Program.cs",
+              "RelativeDocumentMoniker": "E-CommerceSess01\\Program.cs",
+              "ToolTip": "D:\\RouteTasks\\API\\Session01\\E-CommerceSess01\\E-CommerceSess01\\Program.cs",
+              "RelativeToolTip": "E-CommerceSess01\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T05:54:09.256Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
